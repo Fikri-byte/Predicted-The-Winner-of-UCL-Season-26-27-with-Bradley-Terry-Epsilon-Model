@@ -2,7 +2,9 @@
 
 Paper and R code for **Case 3, Mathematics Profession Seminar and Scientific Writing Competition 2026** (HIMATIKA, Faculty of Mathematics and Natural Sciences, Universitas Padjadjaran).
 
-**Authors:** Fikri Priardani, Adrian Yusuf Kurniadi, Christian Edbert
+Authored-by : Fikri Priardani <fikripriardani07@gmail.com>
+Co-authored-by: Christian Edbert <210123627+Christianedbrt@users.noreply.github.com>
+Co-authored-by: Adrian Yusuf Kurniadi <210119777+scored3@users.noreply.github.com>
 
 ---
 
