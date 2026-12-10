@@ -4,7 +4,7 @@ Paper and R code for **Case 3, Mathematics Profession Seminar and Scientific Wri
 
 Authored-by : Fikri Priardani <fikripriardani07@gmail.com>
 Co-authored1-by: Christian Edbert <210123627+Christianedbrt@users.noreply.github.com>
-Co-authored2-by: Adrian Yusuf Kurniadi <210119777+scored3@users.noreply.github.com>
+Co-authored2-by: Adrian Yusuf Kurniadi <adrian.yusuf.k@gmail.com>
 
 ---
 
