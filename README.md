@@ -112,4 +112,4 @@ The full methodology, theory, and references are in the PDF paper in `docs/` (wr
 - Gneiting, T., & Raftery, A. E. (2007). Strictly proper scoring rules, prediction, and estimation. *JASA*, 102(477), 359–378.
 - Brier, G. W. (1950). Verification of forecasts expressed in terms of probability. *Monthly Weather Review*, 78(1), 1–3.
 
-The full reference list is in the paper.
+See paper for the complete list of references.
